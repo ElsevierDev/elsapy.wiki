@@ -21,6 +21,7 @@ Not all indexes accept free-text queries, and instead require specific index fie
     myAuthSrch = ElsSearch('keuskamp','author')
 
 But this one does:
+
     myAuthSrch = ElsSearch('authlast(keuskamp)','author')
 
 To find out which search syntax is valid for which index, look at our [search tips](http://api.elsevier.com/documentation/searchtips.html).

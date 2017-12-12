@@ -24,4 +24,4 @@ But this one does:
 
     myAuthSrch = ElsSearch('authlast(keuskamp)','author')
 
-To find out which search syntax is valid for which index, look at our [search tips](http://api.elsevier.com/documentation/searchtips.html).
+To find out which search syntax is valid for which index, look at our [search tips](https://dev.elsevier.com/tips/ScopusSearchTips.htm).

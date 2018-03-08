@@ -48,7 +48,7 @@ For convenience, some elements from an object's .data property are available as 
 
 Author and affiliation objects have another feature: we can tell them to retrieve and store a list of the documents associated with them. For example (again using the previously established 'myCl' connection):
 
-    myAuth.readDocs(myCl)
+    myAuth.read_docs(myCl)
 
 This causes the author object to retrieve (using multiple requests, if need be) and internally store the list of documents written by the author. After this, we can access this list using its .doc_list property:
 
